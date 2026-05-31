@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-tesseract-ocr"
+version = "0.1.0"
+description = "A small CLI wrapper for batch OCR with Tesseract."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "MINGHAO WANG", email = "fifteenwmh@outlook.com" }
+]
+dependencies = []
+
+[project.scripts]
+my-tesseract-ocr = "my_tesseract_ocr.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
